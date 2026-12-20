@@ -24,6 +24,6 @@ Investigated employee compensation equality scores across factories and job role
 - Scores skew negative across almost all roles, with leadership and management bands showing the heaviest pay gaps.
 
 ## Dashboard & Files
-- **Tableau Dashboard:** `visuals/dashboard.png` *(add your Tableau Public link here after publishing)*
+- **Tableau Dashboard:** `visuals/sheet1.png` 
 - **Python Script:** `equality_analysis.py`
 - **Datasets:** `data/Task 5 Equality Table.xlsx` (input) and `data/Task_5_Equality_Table_Completed.xlsx` (formula-classified output)
